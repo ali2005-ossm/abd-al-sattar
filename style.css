@@ -1,0 +1,146 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Navbar */
+.navbar {
+  background: linear-gradient(to right, #6dd5ed, #2193b0);
+  padding: 15px 0;
+  text-align: center;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.navbar a:hover {
+  text-decoration: underline;
+}
+
+/* Contact Section */
+.contact {
+  background-color: #fffef8;
+  max-width: 600px;
+  margin: 50px auto;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.contact h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.contact p {
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+.contact a {
+  color: #1d4ed8;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.contact form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.contact label {
+  font-weight: 500;
+}
+
+.contact input,
+.contact textarea {
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  width: 100%;
+  resize: none;
+}
+
+.contact button {
+  background-color: #2b2be2;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.contact button:hover {
+  background-color: #1d1de0;
+}
+
+/* Skills Section */
+.skills {
+  background-color: #fffef8;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.skills h2 {
+  font-size: 28px;
+  margin-bottom: 25px;
+}
+
+.skills-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+}
+
+.skill-box {
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  padding: 15px 30px;
+  font-weight: 600;
+  text-transform: lowercase;
+}
+
+/* Footer */
+footer {
+  background-color: #fffef8;
+  text-align: center;
+  padding: 30px 0;
+  border-top: 1px solid #eee;
+}
+
+footer p {
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.social-icons img {
+  width: 25px;
+  margin: 0 8px;
+  vertical-align: middle;
+}
+
+.home-link {
+  display: inline-block;
+  margin-top: 10px;
+  color: #000;
+  text-decoration: none;
+  font-weight: 500;
+}
